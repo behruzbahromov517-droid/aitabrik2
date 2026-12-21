@@ -1,0 +1,9 @@
+{
+  "welcome": "🎉 AI TABRIK BOTga xush kelibsiz!",
+  "choose_category": "Tabrik kategoriyasini tanlang:",
+  "enter_name": "Tabrik kimga mo‘ljallangan? Ismini yozing:",
+  "error_db": "Ma'lumotlar bazasi bilan xatolik yuz berdi. Iltimos, keyinroq urinib ko‘ring.",
+  "tts_unavailable": "Lokal ovoz tizimi mavjud emas. README'dagi TTS sozlamasini bajaring.",
+  "video_unavailable": "FFmpeg topilmadi yoki video funksiyasi o‘chirilgan.",
+  "blocked": "⛔ Siz botdan bloklangansiz."
+}
